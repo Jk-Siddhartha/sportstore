@@ -10,7 +10,7 @@
             <h1 class="text-4xl md:text-5xl font-bold mb-4">Gear Up For Victory</h1>
             <p class="text-xl mb-8 pr-10">Premium sports equipment for champions. Shop the latest gear from top brands.</p>
             <a href="#products" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 inline-block">
-                Shop Now
+                Shop Now Here
             </a>
         </div>
         <div class="md:w-1/2">
